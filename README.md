@@ -1,4 +1,4 @@
-# POC NestJS Microservices TCP
+# POC NestJS Microservices gRPC
 
 ## Descripción
 
