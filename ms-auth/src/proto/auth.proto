@@ -1,0 +1,17 @@
+syntax = "proto3";
+
+package auth;
+
+service AuthService {
+  rpc GetUserById (GetUserByIdRequest) returns (UserResponse) {}
+}
+
+message GetUserByIdRequest {
+  int32 userId = 1;
+}
+
+message UserResponse {
+  int32 id = 1;
+  string name = 2;
+  string email = 3;
+}
